@@ -14,5 +14,5 @@ Pour ce faire:
     - ksoap2-base-xxx-SNAPSHOT.jar
     - ksoap2-j2se-xxx-SNAPSHOT.jar
 5. Prenez ces fichiers et copiez les dans le répertoire "app/libs" du projet ÉTSMobile-V2 (Créez le répertoire si ce n'est pas déjà fait)
-6. Incluez ces librairies dans la configuration Gradle du module "app". (Répertoire "app/build.gradle") [cette réponse](https://stackoverflow.com/a/16628496) du forum StackOverflow peut être utilisé pour importer les librairies.
+6. Incluez ces librairies dans la configuration Gradle du module "app". (Répertoire "app/build.gradle") [Cette réponse](https://stackoverflow.com/a/16628496) du forum StackOverflow peut être utilisé pour importer les librairies.
 7. Compilez le projet et essayez-le!
