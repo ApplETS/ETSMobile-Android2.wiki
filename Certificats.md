@@ -22,4 +22,4 @@ Lorsque le fichier est obtenu, celui-ci peut être copié dans le répertoire "a
 
 ### KSoap2-Android
 
-Afin de pouvoir effectuer des appels SOAP avec les différents points d'accès de l'école, (Notamment Signets) un client OkHttp est utilisé à la place d'un objet de la classe `HttpURLConnection`. Pour ce faire, il est possible que la source de KSoap-Android doive être modifié afin de mettre à jour la version de la librairie utilisée par celle-ci. Au besoin, allez sur la [page d'ajustements](https://github.com/ApplETS/ETSMobile-Android2/wiki/KSoap2-Android-et-OkHttp) pour KSoap2-Android du wiki afin d'en savoir plus sur la marche à suivre.
+Afin de pouvoir effectuer des appels SOAP avec les différents points d'accès de l'école, (Notamment Signets) un client OkHttp est utilisé à la place d'un objet de la classe `HttpURLConnection`. Pour ce faire, il est possible que la source de KSoap-Android doive être modifié afin de mettre à jour la version de la librairie utilisée par celle-ci. Au besoin, allez sur la [page d'ajustements](https://github.com/ApplETS/ETSMobile-Android2/wiki/KSoap2-et-OkHttp) pour KSoap2-Android du wiki afin d'en savoir plus sur la marche à suivre.
