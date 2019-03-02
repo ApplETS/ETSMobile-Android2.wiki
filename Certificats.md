@@ -20,6 +20,6 @@ Lorsque le fichier est obtenu, celui-ci peut être copié dans le répertoire "a
 [OkHttp](https://square.github.io/okhttp/) est un client HTTP créé par Square et qui est notamment utilisé dans d'autres librairies comme [Retrofit](https://square.github.io/retrofit/). Celui-ci est utilisé pour l'ensemble des requêtes dans l'application. Afin que celui-ci puisse supporter le certificat nouvellement crée, une méthode statique de la classe [`TLSUtilities`](https://github.com/ApplETS/ETSMobile-Android2/blob/master/app/src/main/java/ca/etsmtl/applets/etsmobile/http/TLSUtilities.java) s'occupe de créer les clients qui seront utilisé notamment dans [`DataManager`](https://github.com/ApplETS/ETSMobile-Android2/blob/master/app/src/main/java/ca/etsmtl/applets/etsmobile/http/DataManager.java), [`SignetsMobileSoap`](https://github.com/ApplETS/ETSMobile-Android2/blob/master/app/src/main/java/ca/etsmtl/applets/etsmobile/http/soap/SignetsMobileSoap.java) et autres...
 
 
-### KSoap-Android
+### KSoap2-Android
 
 Afin de pouvoir effectuer des appels SOAP avec les différents points d'accès de l'école, (Notamment Signets) un client OkHttp est utilisé à la place d'un objet de la classe `HttpURLConnection`. Pour ce faire, il est possible que la source de KSoap-Android doive être modifié afin de mettre à jour la version de la librairie utilisée par celle-ci. Au besoin, allez sur la [page d'ajustements](https://github.com/ApplETS/ETSMobile-Android2/wiki/Ajustements-pour-KSoap-Android2) pour KSoap2-Android du wiki afin d'en savoir plus sur la marche à suivre.
